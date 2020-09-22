@@ -1,5 +1,7 @@
 # TODO
 
+* Add README.
+* Produce a usable BOM.
 * Measure the power consumption.
 * Figure out why signal from Oslo island ferries cannot be received.
 
