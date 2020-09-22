@@ -2,7 +2,6 @@
 
 * Measure the power consumption.
 * Figure out why signal from Oslo island ferries cannot be received.
-* Move shell to its own CDC-ACM device, provide pure NMEA data on the first device.
 
 # Ideas for a future versions
 
